@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace 'com.isabella.assistant'
+    namespace 'com.isabella.app'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.isabella.assistant'
+        applicationId 'com.isabella.app'
         minSdk 26
-        targetSdk 35
+        targetSdk 34
         versionCode 1
         versionName '1.0'
     }
